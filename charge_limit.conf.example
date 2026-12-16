@@ -1,0 +1,39 @@
+# Android Quasi-Bypass Charge v3.0 Configuration
+# Copy to /data/adb/charge_limit.conf (hot-reloaded every POLL_INTERVAL seconds, no reboot needed)
+
+# --- State-of-Charge (%) thresholds ---
+STOP_CAP=75
+BYPASS_HIGH=70
+BYPASS_LOW=60
+RESUME_CAP=55
+
+# --- Physical voltage failsafe thresholds (uV, guards against fuel-gauge drift) ---
+STOP_VOLT=4120000
+RESUME_VOLT_HIGH=4020000
+LOW_VOLT=3800000
+RESUME_VOLT_LOW=3980000
+CAP_CHG_GATE_VOLT=3950000
+CAP_PAUSE_GATE_VOLT=3900000
+
+# --- Adaptive quasi-bypass USB input current limit (uA) ---
+BYPASS_ICL_INIT=100000
+BYPASS_ICL_MIN=75000
+BYPASS_ICL_MAX=350000
+BYPASS_ICL_STEP=25000
+BYPASS_DEADBAND=25000
+
+# --- Thermal protection (0.1 C; 420 = 42.0 C) ---
+MAX_TEMP=420
+RESUME_TEMP=380
+
+# --- Loop polling interval (seconds) ---
+POLL_INTERVAL=30
+
+# --- Optional: override Qualcomm sysfs nodes for other devices ---
+# SUSPEND_NODE="/sys/class/qcom-battery/input_suspend"
+# ICL_NODE="/sys/class/power_supply/usb/input_current_limit"
+# ICL_MAX_NODE="/sys/class/power_supply/usb/current_max"
+# CAP_NODE="/sys/class/power_supply/battery/capacity"
+# TEMP_NODE="/sys/class/power_supply/battery/temp"
+# VOLT_NODE="/sys/class/power_supply/battery/voltage_now"
+# CUR_NODE="/sys/class/power_supply/battery/current_now"

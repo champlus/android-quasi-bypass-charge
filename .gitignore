@@ -1,0 +1,4 @@
+*.zip
+*.log
+*.orig
+.DS_Store
