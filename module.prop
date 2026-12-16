@@ -3,4 +3,4 @@ name=Android Quasi-Bypass Charge
 version=v3.0
 versionCode=300
 author=champlus
-description=Adaptive quasi-bypass charging and 3-stage anti-overcharge daemon for rooted Qualcomm Android devices plugged in 24/7 (e.g., USB tethering / home server). Dynamically tunes USB input current limit (ICL) in a closed loop for near-0 mA battery net current, with dual-sample voltage failsafes, hysteresis locks, and thermal cutoff.
+description=Closed-loop quasi-bypass charging module for rooted Qualcomm Android devices. Dynamically tunes USB input current limit (ICL) for near-0 mA net battery current, with voltage and thermal failsafes.
